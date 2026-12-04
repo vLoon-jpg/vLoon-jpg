@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  I build things that run unattended — Fabric mods, browser automation, small tools that do one job well.
+  I build things that run unattended whether Fabric mods, browser automation, small tools that do one job well.
   Mostly Java and Python, occasionally whatever the problem actually needs.
 </p>
 
