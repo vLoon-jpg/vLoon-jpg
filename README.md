@@ -34,7 +34,7 @@
 
 | Project | What it is |
 |---|---|
-| [**morefirework**](https://github.com/vLoon-jpg/morefirework) | Minecraft Fabric mod (1.21) that turns fireworks into a combat system — ore rockets, elemental effects, homing seekers. Java 21, ~2.6k lines. |
+| [**morefirework**](https://github.com/vLoon-jpg/morefirework) | Minecraft Fabric mod (1.21) that turns fireworks into a combat system with ore rockets, elemental effects, homing seekers. Java 21, ~2.6k lines. |
 | [**portfolio**](https://github.com/vLoon-jpg/portfolio) | Single-file site with a working terminal emulator, CTF challenges and an auto-generated project list. Vanilla JS, no build step. |
 | [**Steam-Free-Game-Auto-Claimer**](https://github.com/vLoon-jpg/Steam-Free-Game-Auto-Claimer) | FastAPI + Playwright service that claims free Steam games and watches Twitch drops, with a Discord notification feed. |
 | [**RimWorldDownloader**](https://github.com/vLoon-jpg/RimWorldDownloader) | CLI that pulls RimWorld Workshop mods through SteamCMD and installs them into the game folder. |
